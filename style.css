@@ -2,17 +2,58 @@ body {
     background-color:#0d1117;
     color: white;
     font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+
 }
 
 .login-container {
-    width: 440px;
-    margin: 50 px auto;
+    width: 400px;
+    margin-top: 80px;
+    margin-left: 70px;
 
 }
 .username, .password {
     width: 100%;
-    padding: 10px;
+    padding: 13px;
     margin-bottom: 10px;
     border: none;
     border-radius: 5px;
+}
+
+h1{
+
+    text-align: center;
+    position: relative;
+    left: -5px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+input {
+    background-color: #0d1117;
+    border: 2px solid #30363d;
+    border-radius: 6px;
+    color: white;
+    padding: 13px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: black;
+    border-color: none;
+}
+
+.password-line a {
+    white-space: nowrap;
+}
+
+
+.password-line {
+    display: flex;
+    gap: 190px;
+    
 }
