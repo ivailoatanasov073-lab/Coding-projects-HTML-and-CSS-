@@ -57,3 +57,14 @@ input:focus {
     gap: 190px;
     
 }
+
+label[for="username"] {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.password-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
