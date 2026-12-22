@@ -1,11 +1,5 @@
-# GitHub Login Page
-
-This is a small school project I made with HTML and CSS. I tried to make it look like a GitHub login page.
-
-I made this project to practice making forms, buttons, inputs, and styling a webpage.
-
-The buttons are mostly just for the design right now. They do not actually log anyone in.
-
-This is not an official GitHub project.
-
-The MIT License is only for the HTML and CSS code that I made. The GitHub logo picture is from somewhere else, so I do not own it and it is not included in my MIT License.
+This is an unofficial educational mockup and is not affiliated with GitHub.
+The MIT License applies only to the original HTML and CSS code.
+The GitHub logo image is a third-party asset used only for this educational mockup.
+It is not covered by this repository’s MIT License, and ownership remains with the
+original rights holder.
