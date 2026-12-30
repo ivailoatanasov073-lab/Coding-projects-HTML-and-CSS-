@@ -1,5 +1,5 @@
-This is an unofficial educational mockup and is not affiliated with GitHub.
-The MIT License applies only to the original HTML and CSS code.
-The GitHub logo image is a third-party asset used only for this educational mockup.
-It is not covered by this repository’s MIT License, and ownership remains with the
-original rights holder.
+This is just an unofficial project made for educational purposes and is not connected to GitHub.
+
+The MIT License only applies to the original HTML and CSS code I wrote.
+
+The GitHub logo is an image from another source, used only for this school project. It is not included in the MIT License and still belongs to its original owner.
